@@ -1,6 +1,6 @@
 # Pin Connections
 
-This guide matches the FillSense firmware in firmware/FillSense.ino.
+This guide matches the FillSense firmware in [FillSense.ino](../firmware/FillSense/FillSense.ino).
 
 ## HC-SR04 ultrasonic sensor
 
