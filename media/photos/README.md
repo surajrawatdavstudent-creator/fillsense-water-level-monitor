@@ -1,13 +1,9 @@
-# Prototype Photos
+# FillSense prototype gallery
 
-These are original photos of the FillSense hardware prototype.
+| Photo | Visible evidence |
+| --- | --- |
+| [Full setup](safe-test-10cm.jpg) | Arduino Uno, breadboard, sensor and LCD |
+| [Warning display](warning-test-5-1cm.jpg) | LCD reports 5.1 cm and WARNING |
+| [Safe display](lcd-status-closeup.jpg) | LCD close-up showing SAFE |
 
-| File | What it shows |
-|---|---|
-| [safe-test-10cm.jpg](safe-test-10cm.jpg) | Full setup with the LCD showing a safe reading |
-| [warning-test-5-1cm.jpg](warning-test-5-1cm.jpg) | LCD warning reading at 5.1 cm |
-| [lcd-status-closeup.jpg](lcd-status-closeup.jpg) | Close-up of the LCD and status display |
-
-The demonstration video is linked in the main [README](../../README.md).
-
-The photos are kept as supplied. They are not stock images.
+The on-screen gap is an ultrasonic reading. See the [test sheet](../../docs/testing-results.md) for comparison against a ruler.

@@ -18,6 +18,12 @@ FillSense measures the gap between an ultrasonic sensor and the surface of water
 
 The firmware uses median filtering and different entry and recovery thresholds to reduce rapid changes near a boundary. It silences the buzzer after about three seconds without a detected rise. See the [system design](docs/system-design.md) for thresholds and timing.
 
+## What the prototype showed
+
+![FillSense LCD showing a 5.1 cm gap and WARNING status](media/photos/warning-test-5-1cm.jpg)
+
+The LCD photographed here displays **5.1 cm** and **WARNING**. This is the device’s reported gap. The [test sheet](docs/testing-results.md) tracks independent ruler measurements and buzzer timing.
+
 ## Reproduce the build
 
 1. Gather the Arduino Uno, HC-SR04, 16×2 parallel LCD, piezo buzzer and [remaining components](hardware/components.md).
